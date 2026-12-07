@@ -4,9 +4,8 @@
 #     "rich",
 #     "schedule",
 # ]
-# requires-python = ">=3.11"
+# requires-python = ">=3.12"
 # ///
-from __future__ import annotations
 
 import argparse
 import asyncio

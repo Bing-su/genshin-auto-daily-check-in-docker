@@ -11,7 +11,7 @@ tasks:
   update:
     cmds:
       - uv sync --all-extras --all-groups --upgrade
-      - prek auto-update
+      - prek autoupdate
       - task: export
     desc: Update all dependencies
 
